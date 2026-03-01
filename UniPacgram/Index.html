@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniPacGram</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet" />
+</head>
+<body>
+    <div class="container">
+        
+        <nav class="sidebar">
+            <a href="#" class="nav-item" title="Início"><span class="material-symbols-outlined icon-fill">home</span></a>
+            <a href="#" class="nav-item" title="Pesquisa"><span class="material-symbols-outlined">search</span></a>
+            <a href="#" class="nav-item icon-blue" title="Nova Postagem"><span class="material-symbols-outlined icon-fill">add_circle</span></a>
+            <a href="#" class="nav-item" title="Perfil"><span class="material-symbols-outlined">person</span></a>
+        </nav>
+
+        <main class="main-content">
+            
+            <section class="top-section">
+                <div class="profile-header">
+                    <div class="profile-info">
+                        <img src="/img/retrato-em-close-up-de-um-homem-fazendo-uma-cara_1048944-16841972.avif" alt="Foto de perfil de Maria" class="avatar">
+                        <div class="user-details">
+                            <label class="name">Bernardo Sales </label>
+                            <label class="username">@BeSales</label>
+                        </div>
+                    </div>
+                    <button class="btn-black">Editar Perfil</button>
+                </div>
+
+                <form class="post-form">
+                    <input type="text" placeholder="Digite aqui seus pensamentos!" class="post-input">
+                    <button type="submit" class="btn-black btn-post">Postar</button>
+                </form>
+            </section>
+
+            <section class="feed">
+                
+                <div class="post-block">
+                    <div class="post-header">
+                        <img src="/img/close-up-de-um-homem-zangado-fazendo-cara-contra-um-fundo-branco_1048944-20408003.avif" alt="Foto de João Silva" class="avatar-small">
+                        <label class="post-name">Renato Abrantes    </label>
+                        <label class="post-username">@Renatoabrantes</label>
+                    </div>
+                    <label class="post-content">Hoje foi um ótimo dia para estudar programação! 💻</label>
+                    
+                    <div class="post-actions">
+                        <button class="action-btn">
+                            <span class="material-symbols-outlined icon-heart">favorite</span> 
+                            <label>14 curtidas</label>
+                        </button>
+                        <span class="dot">•</span>
+                        <button class="action-btn">
+                            <span class="material-symbols-outlined">chat_bubble</span> 
+                            <label>3 comentários</label>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="post-block">
+                    <div class="post-header">
+                        <img src="/img/ana paula.jpg" alt="Foto de Ana Paula" class="avatar-small">
+                        <label class="post-name">Gabriely</label>
+                        <label class="post-username">@Gabriely</label>
+                    </div>
+                    <label class="post-content">Alguém aí também está criando um mini feed com HTML e CSS?</label>
+                    
+                    <div class="post-actions">
+                        <button class="action-btn">
+                            <span class="material-symbols-outlined icon-heart">favorite</span> 
+                            <label>9 curtidas</label>
+                        </button>
+                        <span class="dot">•</span>
+                        <button class="action-btn">
+                            <span class="material-symbols-outlined">chat_bubble</span> 
+                            <label>1 comentário</label>
+                        </button>
+                    </div>
+                </div>
+
+            </section>
+        </main>
+    </div>
+</body>
+</html>
